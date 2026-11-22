@@ -1,0 +1,173 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background-color: #073763;
+    color: white;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1 {
+    color: #ff2020;
+    border-bottom: 3px solid #ffcc00;
+    padding-bottom: 8px;
+}
+
+h2 {
+    color: #ffcc00;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.main-header {
+    text-align: center;
+    background-color: #111827;
+    padding: 25px;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+}
+
+.main-header h1 {
+    border-bottom: none;
+}
+
+.logo {
+    width: 200px;
+    max-width: 100%;
+}
+
+.navigation {
+    text-align: center;
+    padding: 18px;
+}
+
+.navigation a {
+    margin: 0 12px;
+}
+
+.section-box {
+    background-color: #0b2545;
+    padding: 20px;
+    margin: 25px 0;
+    border: 2px solid #ffcc00;
+    border-radius: 12px;
+}
+
+.stadium-img {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    border: 3px solid #ffcc00;
+}
+
+.squad-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.position-box {
+    background-color: #142f50;
+    padding: 18px;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+}
+
+.position-box h2 {
+    text-align: center;
+    background-color: #b00000;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+a {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+a:hover {
+    color: white;
+}
+
+button {
+    background-color: #b00000;
+    color: white;
+    border: 2px solid #ffcc00;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff2020;
+}
+
+.theme-section {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #ffcc00;
+}
+
+/* Light Mode */
+body.light-theme {
+    background-color: #f0f0f0;
+    color: #222222;
+}
+
+body.light-theme .main-header {
+    background-color: #ffffff;
+}
+
+body.light-theme .section-box {
+    background-color: #ffffff;
+}
+
+body.light-theme .position-box {
+    background-color: #e5e5e5;
+}
+
+body.light-theme h2 {
+    color: #b00000;
+}
+
+body.light-theme footer {
+    color: #b00000;
+}
+
+body.light-theme a:hover {
+    color: #b00000;
+}
+
+/* Mobile-friendly layout */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .navigation a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
